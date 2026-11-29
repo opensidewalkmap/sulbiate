@@ -1,28 +1,15 @@
 [
     {
-        "id": 192551014,
-        "user": "DeFra85",
-        "uid": 13445186,
-        "comment": "Specify path surfaces",
-        "created_at": "2026-11-27T17:12:19Z",
-        "changeset_changes_count": 3,
-        "oswm_changes_count": 3,
-        "changes_count": 3,
+        "id": 192573141,
+        "user": "EP66",
+        "uid": 24641944,
+        "comment": "mapped holes1 - 3",
+        "created_at": "2026-11-28T09:59:49Z",
+        "changeset_changes_count": 132,
+        "oswm_changes_count": 1,
+        "changes_count": 132,
         "additions": 0,
-        "modifications": 3,
-        "deletions": 0
-    },
-    {
-        "id": 192531106,
-        "user": "Alex202210",
-        "uid": 9345234,
-        "comment": "Add cnr, cnr-Latn, and cnr-Cyrl names.",
-        "created_at": "2026-11-27T10:14:35Z",
-        "changeset_changes_count": 49,
-        "oswm_changes_count": 2,
-        "changes_count": 49,
-        "additions": 0,
-        "modifications": 2,
+        "modifications": 1,
         "deletions": 0
     }
 ]
