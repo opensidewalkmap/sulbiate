@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/sulbiate/data/updates/pipeline_decision.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 367,
+    "byte_size": 353,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "a482bd7197b5629b4cbb6e4e27f1796b81faac3c2c5c00b62e3cb0696cbf23d6"
+      "value": "4118bfe28b0aace4a67d580a3e0bec2c119659ad6e2be9d45a70e92161e2d89b"
     }
   },
   "links": [

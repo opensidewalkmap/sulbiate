@@ -150,10 +150,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 367,
+      "byte_size": 353,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a482bd7197b5629b4cbb6e4e27f1796b81faac3c2c5c00b62e3cb0696cbf23d6"
+        "value": "4118bfe28b0aace4a67d580a3e0bec2c119659ad6e2be9d45a70e92161e2d89b"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 231,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "74ee8c7e41b1d537ec06c2fa30347baed3167a51fe77b8060ab2ee04504a0c8d"
+        "value": "f75723f1d890dd0f39884a69a198dc96dd19c8ea401d9399887fdffeb9b45d83"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 93321,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "313bc6962ecafac7249633edfeb5085c110d58d9ed6233cd11f01f59e2f89772"
+        "value": "276c27f6a4489e01612a103effc3e0280f838a3a048e934830ff9c1acf8167f0"
       }
     },
     {
@@ -198,10 +198,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/updates/yesterday.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 353,
+      "byte_size": 2,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "42bf265abf2870a0715f341f5d35662b1d2547170bb9fddc64ac5402abcabddd"
+        "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
       }
     }
   ],

@@ -4,22 +4,6 @@
     <title>OSWM Watcher Changeset Activity - Sulbiate, Italy</title>
     <link>https://opensidewalkmap.github.io/sulbiate/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Sulbiate, Italy.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 16:31:25 GMT</lastBuildDate>
-    <item>
-        <title>[Activity] OSM Changeset 192573141 by EP66 (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192573141</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192573141&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/EP66&quot;&gt;EP66&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; mapped holes1 - 3&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192573141&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192573141&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Sat, 28 Nov 2026 09:59:49 GMT</pubDate>
-        <guid isPermaLink="false">activity_192573141</guid>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 20:27:25 GMT</lastBuildDate>
 </channel>
 </rss>
