@@ -34,16 +34,16 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-03T09:27:43+00:00",
+    "updated": "2026-12-04T16:16:49+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-03T09:19:05Z",
       "Versioning Data": "2026-11-29T16:54:59Z",
-      "Data Pre-Processing": "2026-12-03T09:19:07Z",
-      "Data Quality Tool": "2026-12-03T09:19:30Z",
-      "Completeness Analysis": "2026-12-03T09:21:39Z",
-      "Statistical Charts": "2026-12-03T09:27:43Z",
+      "Data Pre-Processing": "2026-12-04T16:14:38Z",
+      "Data Quality Tool": "2026-12-04T16:15:02Z",
+      "Completeness Analysis": "2026-12-04T16:16:37Z",
+      "Statistical Charts": "2026-12-04T16:16:49Z",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-12-02T04:59:36Z",
+      "Pipeline Success": "2026-12-03T09:29:57Z",
       "Wiki check for keys": "2026-11-29T16:55:30Z"
     }
   },
@@ -67,11 +67,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-03T09:27:43+00:00",
+    "generated_at": "2026-12-04T16:16:49+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "commit_date": "2026-11-28T15:11:44-03:00"
+      "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "commit_date": "2026-12-03T21:33:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/sulbiate/data/updates/pipeline_decision.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 376,
+    "byte_size": 367,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "dcbb861f5298b948d1cf8e661c57f3148f1a9122eb40297e68d23cfb66bc41dc"
+      "value": "c9609ad0b3f49ce6ce2d76d5088ce3285c5d75c7be6359bbedee7358508e80a0"
     }
   },
   "links": [

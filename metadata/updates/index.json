@@ -65,16 +65,16 @@
     "geometry": "https://opensidewalkmap.github.io/sulbiate/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-03T09:27:43+00:00",
+    "updated": "2026-12-04T16:16:49+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-03T09:19:05Z",
       "Versioning Data": "2026-11-29T16:54:59Z",
-      "Data Pre-Processing": "2026-12-03T09:19:07Z",
-      "Data Quality Tool": "2026-12-03T09:19:30Z",
-      "Completeness Analysis": "2026-12-03T09:21:39Z",
-      "Statistical Charts": "2026-12-03T09:27:43Z",
+      "Data Pre-Processing": "2026-12-04T16:14:38Z",
+      "Data Quality Tool": "2026-12-04T16:15:02Z",
+      "Completeness Analysis": "2026-12-04T16:16:37Z",
+      "Statistical Charts": "2026-12-04T16:16:49Z",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-12-02T04:59:36Z",
+      "Pipeline Success": "2026-12-03T09:29:57Z",
       "Wiki check for keys": "2026-11-29T16:55:30Z"
     }
   },
@@ -98,11 +98,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-03T09:27:43+00:00",
+    "generated_at": "2026-12-04T16:16:49+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "commit_date": "2026-11-28T15:11:44-03:00"
+      "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "commit_date": "2026-12-03T21:33:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -141,7 +141,7 @@
       "byte_size": 3411,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "26226c01f893b100a030cbcd68521cf06d7a86f3f2cf4316a3a6c5e550e34a27"
+        "value": "31906941264c515bb8b551124a8e4183a40fe7ee7f179cf70fc0575fc14e5261"
       }
     },
     {
@@ -150,10 +150,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 376,
+      "byte_size": 367,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "dcbb861f5298b948d1cf8e661c57f3148f1a9122eb40297e68d23cfb66bc41dc"
+        "value": "c9609ad0b3f49ce6ce2d76d5088ce3285c5d75c7be6359bbedee7358508e80a0"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "811f783e40dca1b2e5e730ed3305661f3ad8e6b707b3c915e6a1de1bd4f8f769"
+        "value": "e6fed3cb76c0c77cd4316028d15a2f027e1f0b8700f40f87ccbaa477f38d3d17"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 226,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "82a03e6975d0883aaa9cabe1886611641706353d0a1dc3867f56784e2bd8ab44"
+        "value": "810619e04c8b2d71153c19f77b3196aadf787242477ca1ad4e6911b9ef4e108d"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 93321,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "702569b8f7ba239087760ede52112dee0d4cb2498adafba4b4239b4c383e98a9"
+        "value": "9bdecac8c4cf8fc45950ecbdeb0366600d0e23c030011fa876b94fe48f91e831"
       }
     },
     {
