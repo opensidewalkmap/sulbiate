@@ -65,16 +65,16 @@
     "geometry": "https://opensidewalkmap.github.io/sulbiate/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-07T22:03:44+00:00",
+    "updated": "2026-12-08T19:54:59+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-07T21:48:23Z",
+      "Data Fetching": "2026-12-08T19:42:51Z",
       "Versioning Data": "2026-12-06T16:59:27Z",
-      "Data Pre-Processing": "2026-12-07T21:48:25Z",
-      "Data Quality Tool": "2026-12-07T21:48:50Z",
-      "Completeness Analysis": "2026-12-07T22:03:31Z",
-      "Statistical Charts": "2026-12-07T22:03:44Z",
+      "Data Pre-Processing": "2026-12-08T19:42:54Z",
+      "Data Quality Tool": "2026-12-08T19:43:18Z",
+      "Completeness Analysis": "2026-12-08T19:54:47Z",
+      "Statistical Charts": "2026-12-08T19:54:59Z",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
-      "Pipeline Success": "2026-12-06T16:41:21Z",
+      "Pipeline Success": "2026-12-07T22:06:02Z",
       "Wiki check for keys": "2026-12-06T17:00:00Z"
     }
   },
@@ -98,7 +98,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-07T22:03:44+00:00",
+    "generated_at": "2026-12-08T19:54:59+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -117,7 +117,7 @@
       "byte_size": 73,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b576646e18d0416d017d775a8434a408a67117b632ba4aca5b1c3865ca81ed23"
+        "value": "9d26951572e6c1542cdb6a24da12805e20a0e8a8302dc8081b2968fef69298ec"
       }
     },
     {
@@ -141,7 +141,7 @@
       "byte_size": 3411,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5764b1fc7f8707a913d61d3d8c582318528fe1287f1e210cff0086391055db53"
+        "value": "e12c43287094a9d1dc57828019d2142fea0a46af71e283bc227e7d92027aacf5"
       }
     },
     {
@@ -153,7 +153,7 @@
       "byte_size": 376,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7b8bee1f09dc62e48536165d3fc3d1347cfaef2b05ab00f4a7390b86757253d4"
+        "value": "14a1bffd6e22e7f775e65e326f9a5b06501b9a2b5cd23851e9c3722e28ba556d"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0c6313dcea6c9e1d335becbf4155e38d78b8d15c1327a53465c5ced89dd2da01"
+        "value": "d8c444b1886aecc7dcf06e2d66dc1706f884bcf68ddc9ffe09f9da7c05a429f3"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 226,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ef367bb4b4565aab3ccbd864786cd6156bee8de1d90b67d8b7325f5b4dac1976"
+        "value": "851cff9dde2a349a520d9e8c879d446370d269354bb1c3abd4f70d28af5b5745"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 93321,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7c9079b30ab70b3c0e8829248151853bcc014c5001c96894c88ccdd4388c9ed8"
+        "value": "3bce5e061e71970edf5d1c464036ca73c1c10857d07d113f509ade91f0ba7672"
       }
     },
     {
