@@ -1,1 +1,54 @@
-[]
+[
+    {
+        "id": 193095542,
+        "user": "PanMedved",
+        "uid": 24248816,
+        "comment": "Revert of my own edits (Jun–Dec 2026): pass tags, names and ele without a permitted source; deleted or moved nodes of other mappers restored.",
+        "created_at": "2026-12-10T08:47:08Z",
+        "changeset_changes_count": 35,
+        "oswm_changes_count": 1,
+        "changes_count": 35,
+        "additions": 0,
+        "modifications": 1,
+        "deletions": 0
+    },
+    {
+        "id": 193095462,
+        "user": "PanMedved",
+        "uid": 24248816,
+        "comment": "Revert of my own edits (Jun–Dec 2026): pass tags, names and ele without a permitted source; deleted or moved nodes of other mappers restored.",
+        "created_at": "2026-12-10T08:45:06Z",
+        "changeset_changes_count": 31,
+        "oswm_changes_count": 1,
+        "changes_count": 31,
+        "additions": 0,
+        "modifications": 1,
+        "deletions": 0
+    },
+    {
+        "id": 193095231,
+        "user": "PanMedved",
+        "uid": 24248816,
+        "comment": "Revert of my own edits (Jun–Dec 2026): pass tags, names and ele without a permitted source; deleted or moved nodes of other mappers restored.",
+        "created_at": "2026-12-10T08:39:46Z",
+        "changeset_changes_count": 24,
+        "oswm_changes_count": 1,
+        "changes_count": 24,
+        "additions": 0,
+        "modifications": 1,
+        "deletions": 0
+    },
+    {
+        "id": 193094944,
+        "user": "PanMedved",
+        "uid": 24248816,
+        "comment": "Revert of my own edits (Jun–Dec 2026): pass tags, names and ele without a permitted source; deleted or moved nodes of other mappers restored.",
+        "created_at": "2026-12-10T08:33:15Z",
+        "changeset_changes_count": 29,
+        "oswm_changes_count": 1,
+        "changes_count": 29,
+        "additions": 0,
+        "modifications": 1,
+        "deletions": 0
+    }
+]
