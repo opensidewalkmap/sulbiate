@@ -37,7 +37,7 @@
   "potential_footways": {
     "status": "ok",
     "source_sha256": "b995aaa404248c0bf42e77e63e91dd404aeae0f4ea3cd3f3b805539eea8d5c92",
-    "filesize": 583492,
+    "filesize": 583485,
     "input_features": 51,
     "max_zoom": 20
   },
@@ -51,7 +51,7 @@
   "pedestrian_areas": {
     "status": "ok",
     "source_sha256": "cad3470fabdeb99f84db50fe563fa624f3dea508999477fd16ebd65d247436dd",
-    "filesize": 13438,
+    "filesize": 13463,
     "input_features": 2,
     "max_zoom": 20
   }

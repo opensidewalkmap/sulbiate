@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/sulbiate/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-12T00:46:22+00:00",
+    "updated": "2026-12-12T23:21:37+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-12T00:44:29Z",
+      "Data Fetching": "2026-12-12T23:19:21Z",
       "Versioning Data": "2026-12-06T16:59:27Z",
-      "Data Pre-Processing": "2026-12-12T00:44:31Z",
-      "Data Quality Tool": "2026-12-12T00:44:54Z",
-      "Completeness Analysis": "2026-12-12T00:46:06Z",
-      "Statistical Charts": "2026-12-12T00:46:22Z",
+      "Data Pre-Processing": "2026-12-12T23:19:23Z",
+      "Data Quality Tool": "2026-12-12T23:19:46Z",
+      "Completeness Analysis": "2026-12-12T23:21:24Z",
+      "Statistical Charts": "2026-12-12T23:21:37Z",
       "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-11T00:33:30Z",
+      "Pipeline Success": "2026-12-12T00:48:25Z",
       "Wiki check for keys": "2026-12-06T17:00:00Z"
     }
   },
@@ -101,7 +101,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-12T00:46:22+00:00",
+    "generated_at": "2026-12-12T23:21:37+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
@@ -165,10 +165,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/tiles/pedestrian_areas.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 13438,
+      "byte_size": 13463,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7457a3b68bf5169dd90ff3823f9cc92a1f44b4a297304278f2c37904e20b93f1"
+        "value": "64495f36218f169f61f65ea4f23b7b6e0a99ae160dcc749dce83d39abd897258"
       }
     },
     {
@@ -177,10 +177,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/tiles/potential_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 583492,
+      "byte_size": 583485,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9f7b1b2de8cc7e9ee7f20daaf7b3677b979144a57248a66ae5b76f088c7f405f"
+        "value": "6d2ecdae7d526138add3a56e30660ea1d46bde2b0abab975ce025c0bf3039b8b"
       }
     },
     {
@@ -216,7 +216,7 @@
       "byte_size": 1618,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b4fe1fe8c3a8415a086d6434bfc934c5e25583745d09bc320bebc2e609f7f191"
+        "value": "e2576fbab29b962f06f982e0a7b82ce7f46b415bf7da0440cdd72c08972425f3"
       }
     }
   ],
