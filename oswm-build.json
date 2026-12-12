@@ -2,8 +2,8 @@
   "schema_version": 1,
   "build_contract": 1,
   "node": "Sulbiate, Italy",
-  "generated_at": "2026-12-11T00:33:29Z",
-  "mode": "rebuild",
+  "generated_at": "2026-12-12T00:48:25Z",
+  "mode": "generate",
   "core": {
     "repository": "kauevestena/oswm_codebase",
     "sha": "35fe15b84b47bcaf8c306c1876087edf5f453aad"
