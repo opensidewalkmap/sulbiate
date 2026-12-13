@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Sulbiate, Italy",
-    "generated_at": "2026-12-12T23:19:41.504442+00:00",
+    "generated_at": "2026-12-13T23:01:04.397842+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -381,10 +381,10 @@
             "unknown": 0,
             "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.199863,
-            "max": 9.839836,
-            "mean": 5.382903,
-            "median": 5.905544,
+            "min": 0.202601,
+            "max": 9.842574,
+            "mean": 5.385641,
+            "median": 5.908282,
             "bins": [
                 {
                     "label": "0–<2",

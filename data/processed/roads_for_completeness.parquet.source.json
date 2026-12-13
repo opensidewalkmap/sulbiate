@@ -1,3 +1,9 @@
 {
-    "provider": "overpass"
+    "provider": "geofabrik_pbf",
+    "region": "nord-ovest",
+    "source_url": "https://download.geofabrik.de/europe/italy/nord-ovest/nord-ovest-latest.osm.pbf",
+    "snapshot_timestamp": "2026-12-12T21:21:21Z",
+    "acquired_at": "2026-12-13T23:19:15Z",
+    "sha256": "ca5b9e38754f4046040f1227e5f1b1a88c87d5525ad73d62245dc5b1c85a4c70",
+    "cache_hit": false
 }
