@@ -4,22 +4,22 @@
     <title>OSWM Watcher Changeset Activity - Sulbiate, Italy</title>
     <link>https://opensidewalkmap.github.io/sulbiate/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Sulbiate, Italy.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 23:22:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:02:06 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 193213565 by trigpoint (0 additions, 35 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193213565</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193213565&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/trigpoint&quot;&gt;trigpoint&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Revert changes using prohibited source&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193290550 by Bluti Fruti (6 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193290550</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193290550&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Bluti Fruti&quot;&gt;Bluti Fruti&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Aggiunte informazioni su luoghi e strade verificate sul posto (31 modifiche)&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 35&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 6&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193213565&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193213565&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193290550&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193290550&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sat, 12 Dec 2026 22:14:02 GMT</pubDate>
-        <guid isPermaLink="false">activity_193213565</guid>
+        <pubDate>Mon, 14 Dec 2026 16:14:37 GMT</pubDate>
+        <guid isPermaLink="false">activity_193290550</guid>
     </item>
 </channel>
 </rss>

@@ -65,14 +65,14 @@
     "geometry": "https://opensidewalkmap.github.io/sulbiate/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-13T23:43:39+00:00",
+    "updated": "2026-12-15T04:00:23+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-12T23:19:21Z",
+      "Data Fetching": "2026-12-15T03:58:16Z",
       "Versioning Data": "2026-12-13T23:42:59Z",
-      "Data Pre-Processing": "2026-12-13T23:43:01Z",
-      "Data Quality Tool": "2026-12-13T23:43:02Z",
-      "Completeness Analysis": "2026-12-13T23:20:59Z",
-      "Statistical Charts": "2026-12-13T23:43:06Z",
+      "Data Pre-Processing": "2026-12-15T03:58:19Z",
+      "Data Quality Tool": "2026-12-15T03:58:44Z",
+      "Completeness Analysis": "2026-12-15T04:00:11Z",
+      "Statistical Charts": "2026-12-15T04:00:23Z",
       "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
       "Pipeline Success": "2026-12-13T23:22:45Z",
       "Wiki check for keys": "2026-12-13T23:43:39Z"
@@ -98,7 +98,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-13T23:43:39+00:00",
+    "generated_at": "2026-12-15T04:00:23+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -117,7 +117,7 @@
       "byte_size": 73,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f0f29e71179188a161895e6ff09f811cb2d761acefba66e78f3420bf2d6ba7f6"
+        "value": "3440a66c024babe736a0a8dff079dcc620df872bb0e17ccf41de20d5609a975d"
       }
     },
     {
@@ -141,7 +141,7 @@
       "byte_size": 3411,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9b66514b3abecfff0fb7fda1e898a4367c1e771a368f57a4861caea726c31c2d"
+        "value": "a35cc9a1dcfff8224cc6142bde69ec5e41595203d945a0a9d14d9e9032781926"
       }
     },
     {
@@ -150,10 +150,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 367,
+      "byte_size": 376,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f067fef7e947799fd0fce1b35b0212fdb9fc78e69188338253406ccf167fb8db"
+        "value": "da7afa81758b16c9a24775375dd8d6892377396b8f43e4d55befbbdecb50cce2"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "af014b91a170397b56af90b797778b97c25b201280ddbe232a00ea00fe9317a0"
+        "value": "32a2180c4c7107a21d4ba44ebfe3dadac33e388649c9ba304a87e07b38a7d5c1"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 226,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5f7b00331267e4b433baf2bc8f73e942a12c2c32cac565b717a714c5930e154f"
+        "value": "1753df4e7476a1b4eda83037fbf6a4a7bf529c6a8e7fbc50095270619ce25c0c"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 93321,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "17315836a58f41767f42c97f3c0ad4e16f2369500dcbbd72799cc5e791294178"
+        "value": "4cb7fc49006e0a3f9f5704732fd2a18c0d5a1fa07fd1401c69aafb5b85dae7d3"
       }
     },
     {
@@ -198,10 +198,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/updates/yesterday.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 380,
+      "byte_size": 419,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "91f2829dca35bff57143ee64ae81f8878f528564e52e974d0688e0a3ec113374"
+        "value": "1a05b0ac19bb839f3be63a2b46799005b9ccfb95a89be000b79e2228c466310d"
       }
     }
   ],
