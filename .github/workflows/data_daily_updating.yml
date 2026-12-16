@@ -3,12 +3,10 @@ name: data_daily_updating
 on:
   # Rebuild all products when the node configuration or build workflow changes.
   push:
-    branches: [main]
+    branches: ["pilot/geofabrik-cutover-validation"]
     paths:
       - ".github/workflows/data_daily_updating.yml"
       - "config.py"
-  schedule:
-    - cron: "30 7 * * *"
   workflow_dispatch:
     inputs:
       force_regeneration:
@@ -22,7 +20,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: oswm-node-writer-${{ github.repository }}
+  group: oswm-node-geofabrik-historical-canary-${{ github.repository }}
   # A new configuration invalidates any build still using the previous one.
   cancel-in-progress: ${{ github.event_name == 'push' }}
 
@@ -35,4 +33,6 @@ jobs:
     with:
       mode: daily
       core_ref: main
+      replication_node: sulbiate
+      dry_run: true
       force_regeneration: ${{ github.event_name == 'push' || inputs.force_regeneration || false }}
