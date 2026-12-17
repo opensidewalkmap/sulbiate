@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/sulbiate/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-16T03:26:13+00:00",
+    "updated": "2026-12-17T14:47:57+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-16T03:05:23Z",
+      "Data Fetching": "2026-12-16T21:21:18Z",
       "Versioning Data": "2026-12-13T23:42:59Z",
-      "Data Pre-Processing": "2026-12-16T03:05:25Z",
-      "Data Quality Tool": "2026-12-16T03:05:44Z",
-      "Completeness Analysis": "2026-12-16T03:26:01Z",
-      "Statistical Charts": "2026-12-16T03:26:13Z",
+      "Data Pre-Processing": "2026-12-17T14:47:18Z",
+      "Data Quality Tool": "2026-12-17T14:47:41Z",
+      "Completeness Analysis": "2026-12-17T14:47:45Z",
+      "Statistical Charts": "2026-12-17T14:47:57Z",
       "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "Pipeline Success": "2026-12-15T04:02:06Z",
+      "Pipeline Success": "2026-12-16T03:27:32Z",
       "Wiki check for keys": "2026-12-13T23:43:39Z"
     }
   },
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-16T03:26:13+00:00",
+    "generated_at": "2026-12-17T14:47:57+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "commit_date": "2026-12-13T12:31:45-03:00"
+      "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
+      "commit_date": "2026-12-16T10:06:26-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -119,10 +119,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/routing/metadata.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 2680,
+      "byte_size": 2681,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "10e6ad9a40c197a553572cbbb2d5d6b421620e778db240afc43ce7a6cf3d5f96"
+        "value": "bc8ba0df02419d62d72698f0c7ba2895ad80ff68cbcedbbcce020b038fae0949"
       }
     },
     {
@@ -131,10 +131,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/routing/network.oswmg.metadata.json",
       "media_type": "application/octet-stream",
       "format": "OSWM Binary Graph",
-      "byte_size": 118744,
+      "byte_size": 118796,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "006d4eaa4daeba8ed45cccfa1708ce9071ad22e9cbba7d0f6167ea5b980990bd"
+        "value": "3318d1c668df3ec975230ce2a42fcf9b93c6b3fac7786eebbbd11c5d595e4576"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/routing/network.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 61538,
+      "byte_size": 61567,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "85c4fc8bd1b953b9d91ca6cd5f52d48459324c09753d5f3a30dcd84e028cc279"
+        "value": "25dc9e90974f7f972a2be338fa2a09a241db3131797ee931c6c6f55526f193be"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 243149,
+      "byte_size": 243269,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5baf168a1d787e4aa0ee98426b4bb62e62f121c4d28d66143dc21ac87e1397e1"
+        "value": "65c6dc22a5d7fc9a78bfb0402ffb10ea162ec24eb930c72cd4f2e6c941806729"
       }
     },
     {
@@ -170,7 +170,7 @@
       "byte_size": 3921,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b3ceb9381cd2324c52ca835f6b11d6f0098b72aec4732f25112802cace50566f"
+        "value": "af700b71503445642eec9d742467996e44fd70269ab6a86d7e260dd0d3eb9db9"
       }
     },
     {
@@ -179,10 +179,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/routing/slope_cache.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 46090,
+      "byte_size": 46266,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "30ab20b0ad9c85a4fc8fb63d5663393d5b699d8baea156ac66be9b717fa1a462"
+        "value": "4ea1b8e3e2a6c3b3c72dfd2a87650bb6800ad2db3a6f46a5ec56bc2d014a9484"
       }
     },
     {
@@ -194,7 +194,7 @@
       "byte_size": 215,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "453238f4ec34e436356a2bd00551e9b03352a38d05f46e5ae4fcaab4a413e143"
+        "value": "dcabd9660fd0c46345772e75079fa1a3c8313952524398de09ca2cdb9d6500d1"
       }
     }
   ],

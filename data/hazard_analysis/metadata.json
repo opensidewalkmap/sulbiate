@@ -1,12 +1,12 @@
 {
   "edge_kind_counts": {
     "crossing": 66,
-    "footway": 118,
+    "footway": 119,
     "sidewalk": 72,
     "stairs": 6
   },
-  "feature_count": 262,
-  "generated_at": "2026-12-16T03:26:14.990186+00:00",
+  "feature_count": 263,
+  "generated_at": "2026-12-17T14:47:59.655888+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
@@ -20,7 +20,7 @@
         "surface_ground_earth_dirt": 18
       },
       "severity_counts": {
-        "0": 198,
+        "0": 199,
         "1": 47,
         "2": 12,
         "3": 5,
@@ -28,7 +28,7 @@
       },
       "status_counts": {
         "hazard_detected": 64,
-        "insufficient_data": 196,
+        "insufficient_data": 197,
         "no_detected_hazard": 2
       }
     },
@@ -46,7 +46,7 @@
         "uphill_8_33_to_12_5": 6
       },
       "severity_counts": {
-        "0": 196,
+        "0": 197,
         "1": 2,
         "2": 47,
         "3": 14,
@@ -54,7 +54,7 @@
       },
       "status_counts": {
         "hazard_detected": 66,
-        "insufficient_data": 195,
+        "insufficient_data": 196,
         "no_detected_hazard": 1
       }
     },
@@ -72,7 +72,7 @@
         "uphill_over_12_5": 1
       },
       "severity_counts": {
-        "0": 198,
+        "0": 199,
         "1": 54,
         "2": 7,
         "3": 3,
@@ -80,7 +80,7 @@
       },
       "status_counts": {
         "hazard_detected": 64,
-        "insufficient_data": 196,
+        "insufficient_data": 197,
         "no_detected_hazard": 2
       }
     },
@@ -98,7 +98,7 @@
         "uphill_over_12_5": 3
       },
       "severity_counts": {
-        "0": 196,
+        "0": 197,
         "1": 0,
         "2": 27,
         "3": 28,
@@ -106,7 +106,7 @@
       },
       "status_counts": {
         "hazard_detected": 66,
-        "insufficient_data": 195,
+        "insufficient_data": 196,
         "no_detected_hazard": 1
       }
     }
@@ -115,7 +115,7 @@
   "ruleset_version": "0.1.0",
   "schema_version": 1,
   "slope_source_counts": {
-    "copernicus_glo30": 262
+    "copernicus_glo30": 263
   },
   "warnings": [
     "Hazard rules are provisional and require participatory calibration.",

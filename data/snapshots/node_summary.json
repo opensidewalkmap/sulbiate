@@ -1,12 +1,12 @@
 {
     "schema_version": 1,
     "node_name": "Sulbiate, Italy",
-    "generated_at": "2026-12-16T03:05:40.336167+00:00",
+    "generated_at": "2026-12-17T14:47:35.913512+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
-            "total": 313,
-            "known": 313,
+            "total": 314,
+            "known": 314,
             "unknown": 0,
             "unknownPercent": 0.0,
             "knownCategoryCount": 8,
@@ -14,37 +14,37 @@
                 {
                     "value": "sidewalks",
                     "count": 72,
-                    "percent": 23.0,
+                    "percent": 22.93,
                     "color": "steelblue"
                 },
                 {
                     "value": "crossings",
                     "count": 66,
-                    "percent": 21.09,
+                    "percent": 21.02,
                     "color": "steelblue"
                 },
                 {
                     "value": "main_footways",
                     "count": 66,
-                    "percent": 21.09,
+                    "percent": 21.02,
                     "color": "#299077"
                 },
                 {
                     "value": "potential_footways",
-                    "count": 51,
-                    "percent": 16.29,
+                    "count": 52,
+                    "percent": 16.56,
                     "color": "#9569a4"
                 },
                 {
                     "value": "kerbs",
                     "count": 49,
-                    "percent": 15.65,
+                    "percent": 15.61,
                     "color": "steelblue"
                 },
                 {
                     "value": "stairways",
                     "count": 6,
-                    "percent": 1.92,
+                    "percent": 1.91,
                     "color": "#8a7e2f"
                 },
                 {
@@ -63,19 +63,19 @@
             "dominant": {
                 "value": "sidewalks",
                 "count": 72,
-                "percent": 23.0,
+                "percent": 22.93,
                 "color": "steelblue"
             },
-            "shannonEntropy": 1.706863,
-            "effectiveDiversity": 5.511643,
-            "lengthFeatureCount": 262,
-            "totalLengthKm": 25.654814,
+            "shannonEntropy": 1.707179,
+            "effectiveDiversity": 5.513388,
+            "lengthFeatureCount": 263,
+            "totalLengthKm": 25.699674,
             "unknownLengthKm": 0.0,
             "lengthKmByCategory": {
                 "sidewalks": 5.385933,
                 "crossings": 0.608683,
                 "main_footways": 5.395141,
-                "potential_footways": 14.136733,
+                "potential_footways": 14.181594,
                 "kerbs": 0.0,
                 "stairways": 0.022032,
                 "pedestrian_areas": 0.0,
@@ -376,15 +376,15 @@
         },
         "age": {
             "kind": "numeric",
-            "total": 313,
+            "total": 314,
             "known": 313,
-            "unknown": 0,
-            "unknownPercent": 0.0,
+            "unknown": 1,
+            "unknownPercent": 0.32,
             "invalid": 0,
-            "min": 0.210815,
-            "max": 9.850787,
-            "mean": 5.393855,
-            "median": 5.916496,
+            "min": 0.213552,
+            "max": 9.853525,
+            "mean": 5.396593,
+            "median": 5.919233,
             "bins": [
                 {
                     "label": "0–<2",
@@ -456,10 +456,10 @@
         },
         "n_revs": {
             "kind": "numeric",
-            "total": 313,
+            "total": 314,
             "known": 313,
-            "unknown": 0,
-            "unknownPercent": 0.0,
+            "unknown": 1,
+            "unknownPercent": 0.32,
             "invalid": 0,
             "min": 1.0,
             "max": 11.0,

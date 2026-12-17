@@ -1,9 +1,8 @@
 {
-    "provider": "geofabrik_pbf",
-    "region": "nord-ovest",
-    "source_url": "https://download.geofabrik.de/europe/italy/nord-ovest/nord-ovest-latest.osm.pbf",
-    "snapshot_timestamp": "2026-12-15T21:21:14Z",
-    "acquired_at": "2026-12-16T03:24:46Z",
-    "sha256": "297ad874ff65183aac8ace3809fa3e65030d0857eab8a42d6e1dae88416d3c59",
-    "cache_hit": false
+    "provider": "geofabrik_city_replication",
+    "source_url": "https://download.geofabrik.de/europe/italy/nord-ovest/updates",
+    "sequence": 4061,
+    "sha256": "9a673fc900d6485b327157a1db05ae94388e57f03665fe1515e5260a4de4b6dd",
+    "snapshot_timestamp": "2026-12-16T21:21:18Z",
+    "acquired_at": "2026-12-17T14:47:44Z"
 }
