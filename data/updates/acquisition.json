@@ -1,8 +1,8 @@
 {
     "provider": "geofabrik_city_replication",
     "source_url": "https://download.geofabrik.de/europe/italy/nord-ovest/updates",
-    "sequence": 4062,
-    "sha256": "7038b30e3ed885a37fd1dffc81d9a2e6e7269063fc2703e8842f602ee0aaaf2d",
-    "snapshot_timestamp": "2026-12-17T21:20:51Z",
-    "acquired_at": "2026-12-18T14:11:35Z"
+    "sequence": 4063,
+    "sha256": "7fe65920486187605cf8d74ed752e1c02ff4ecefa0e9380044cda0c8ae88d3a8",
+    "snapshot_timestamp": "2026-12-18T21:21:19Z",
+    "acquired_at": "2026-12-19T13:27:42Z"
 }
