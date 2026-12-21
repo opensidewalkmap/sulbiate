@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/sulbiate/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-20T14:22:01+00:00",
+    "updated": "2026-12-21T17:02:18+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-19T21:20:56Z",
+      "Data Fetching": "2026-12-20T21:21:20Z",
       "Versioning Data": "2026-12-20T14:21:31Z",
-      "Data Pre-Processing": "2026-12-20T14:21:32Z",
-      "Data Quality Tool": "2026-12-20T14:21:33Z",
-      "Completeness Analysis": "2026-12-20T13:38:03Z",
-      "Statistical Charts": "2026-12-20T14:21:37Z",
+      "Data Pre-Processing": "2026-12-21T17:01:30Z",
+      "Data Quality Tool": "2026-12-21T17:02:00Z",
+      "Completeness Analysis": "2026-12-21T17:02:05Z",
+      "Statistical Charts": "2026-12-21T17:02:18Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
       "Pipeline Success": "2026-12-20T13:39:46Z",
       "Wiki check for keys": "2026-12-20T14:22:01Z"
@@ -101,7 +101,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T14:22:01+00:00",
+    "generated_at": "2026-12-21T17:02:18+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -116,10 +116,10 @@
     "download_url": "https://opensidewalkmap.github.io/sulbiate/data/tiles/potential_footways.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 582274,
+    "byte_size": 581654,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "b242650a026082dcd10e49ba76e9ff96b05ff58efa1ace7f334ef0ce40ea8226"
+      "value": "fd1e0d932719ecc517b7c0c7714b9c2b44ecfc30c4c39dcc8fa1d753950ed294"
     }
   },
   "links": [

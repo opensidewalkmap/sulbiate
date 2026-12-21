@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Sulbiate, Italy",
-    "generated_at": "2026-12-20T13:37:56.168553+00:00",
+    "generated_at": "2026-12-21T17:01:54.803331+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -377,14 +377,14 @@
         "age": {
             "kind": "numeric",
             "total": 314,
-            "known": 313,
-            "unknown": 1,
-            "unknownPercent": 0.32,
+            "known": 314,
+            "unknown": 0,
+            "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.221766,
-            "max": 9.861739,
-            "mean": 5.404806,
-            "median": 5.927447,
+            "min": 0.224504,
+            "max": 9.864476,
+            "mean": 5.40668,
+            "median": 5.930185,
             "bins": [
                 {
                     "label": "0–<2",
@@ -404,7 +404,7 @@
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 96,
+                    "count": 97,
                     "color": "#21918c"
                 },
                 {
@@ -457,20 +457,20 @@
         "n_revs": {
             "kind": "numeric",
             "total": 314,
-            "known": 313,
-            "unknown": 1,
-            "unknownPercent": 0.32,
+            "known": 314,
+            "unknown": 0,
+            "unknownPercent": 0.0,
             "invalid": 0,
             "min": 1.0,
             "max": 11.0,
-            "mean": 1.86901,
+            "mean": 1.866242,
             "median": 2.0,
             "bins": [
                 {
                     "label": "0–<5",
                     "lower": 0.0,
                     "upper": 5.0,
-                    "count": 302,
+                    "count": 303,
                     "color": "#1d1147"
                 },
                 {
