@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/sulbiate/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-23T15:02:39+00:00",
+    "updated": "2026-12-24T15:00:36+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-22T21:21:12Z",
+      "Data Fetching": "2026-12-23T21:21:27Z",
       "Versioning Data": "2026-12-20T14:21:31Z",
-      "Data Pre-Processing": "2026-12-23T15:01:55Z",
-      "Data Quality Tool": "2026-12-23T15:02:22Z",
-      "Completeness Analysis": "2026-12-23T15:02:27Z",
-      "Statistical Charts": "2026-12-23T15:02:39Z",
+      "Data Pre-Processing": "2026-12-24T14:59:51Z",
+      "Data Quality Tool": "2026-12-24T15:00:19Z",
+      "Completeness Analysis": "2026-12-24T15:00:24Z",
+      "Statistical Charts": "2026-12-24T15:00:36Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-21T17:04:14Z",
+      "Pipeline Success": "2026-12-23T15:04:27Z",
       "Wiki check for keys": "2026-12-20T14:22:01Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-23T15:02:39+00:00",
+    "generated_at": "2026-12-24T15:00:36+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -122,7 +122,7 @@
       "byte_size": 12052,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9770f4eab45cb4d0cc48fc262435a2638809d9c9614805bf562989d261ac00be"
+        "value": "b9db591a85dcd19090366d58d549f51f1ef27b792650ebdaba177147a40792ff"
       }
     }
   ],
