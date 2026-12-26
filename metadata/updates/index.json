@@ -33,7 +33,7 @@
   "identifier": "https://opensidewalkmap.github.io/sulbiate/metadata/updates/index.json",
   "resource_type": "collection",
   "title": "Sulbiate, Italy — Update and version history",
-  "abstract": "Refresh status, OSM changeset monitoring, and feature-version history. This collection mirrors data/updates without changing the source data directory.",
+  "abstract": "Refresh status, archived changeset activity, and feature-version history. This collection mirrors data/updates without changing the source data directory.",
   "language": "en",
   "responsible_parties": [
     {
@@ -65,25 +65,25 @@
     "geometry": "https://opensidewalkmap.github.io/sulbiate/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-25T14:59:49+00:00",
+    "updated": "2026-12-26T14:23:30+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-24T21:21:14Z",
+      "Data Fetching": "2026-12-25T21:21:35Z",
       "Versioning Data": "2026-12-20T14:21:31Z",
-      "Data Pre-Processing": "2026-12-25T14:59:03Z",
-      "Data Quality Tool": "2026-12-25T14:59:31Z",
-      "Completeness Analysis": "2026-12-25T14:59:35Z",
-      "Statistical Charts": "2026-12-25T14:59:49Z",
-      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-24T15:03:26Z",
+      "Data Pre-Processing": "2026-12-26T14:22:42Z",
+      "Data Quality Tool": "2026-12-26T14:23:11Z",
+      "Completeness Analysis": "2026-12-26T14:23:16Z",
+      "Statistical Charts": "2026-12-26T14:23:30Z",
+      "OSWM Codebase Revision": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
+      "Pipeline Success": "2026-12-25T15:03:33Z",
       "Wiki check for keys": "2026-12-20T14:22:01Z"
     }
   },
   "lineage": {
-    "process_description": "Generated from node workflow executions and OpenStreetMap history services.",
+    "process_description": "Generated from node workflows, acquisition records, and OpenStreetMap feature versions.",
     "sources": [
       "OpenStreetMap",
-      "ohsome API",
-      "OSWM workflows"
+      "OSWM workflows",
+      "Geofabrik"
     ]
   },
   "quality": {
@@ -98,11 +98,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-25T14:59:49+00:00",
+    "generated_at": "2026-12-26T14:23:30+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
-      "commit_date": "2026-12-24T19:54:02-03:00"
+      "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
+      "commit_date": "2026-12-25T20:54:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -117,7 +117,7 @@
       "byte_size": 328,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "2f3513b2f6f77ae21c036ad61031b7bbdb37d5d40dd61656513dead0ff4d20a1"
+        "value": "0408de922e948049a796d366e578fcf5c0e2568716abd4aff5d512cc92d96d41"
       }
     },
     {
@@ -141,7 +141,7 @@
       "byte_size": 3411,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "99e2699271629b5e53ca082a3c57127f479b5eccd3eaa3064c83bc6c5ac6a57b"
+        "value": "59b36ebfc6b197dd72daef05a40f1247b5386d6e5e9d25c72ccf17159085be6a"
       }
     },
     {
@@ -153,7 +153,7 @@
       "byte_size": 377,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f5c0418191cfe1dc22bc80cb63d26d24b76bcbd586d3ba6887bef6ff79f13ab6"
+        "value": "6167a4817f000dcf1bfdafff67a309091a6ba0d0934382237a6737161e7e9347"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "6914a09e6bf4c02aa5a25da8fb2170f4de858c59b309efbc659b496d98a5dd0a"
+        "value": "205ba102347df5d315dbc7dfeeb8fbfccedb04e654a1063622a7cd53f0781b51"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 275,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e6636c230f3633cd3c7cbf190ec34c242f446be1aa4e4d4ecebe45229343acdb"
+        "value": "98f19bfeff232a365952c785861f54419d39ec1bfed89ffe04e1d0b5ce6198a2"
       }
     },
     {
