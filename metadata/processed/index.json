@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/sulbiate/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-28T18:01:51+00:00",
+    "updated": "2026-12-29T15:55:16+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-27T21:21:36Z",
+      "Data Fetching": "2026-12-28T21:21:02Z",
       "Versioning Data": "2026-12-27T15:16:22Z",
-      "Data Pre-Processing": "2026-12-28T18:01:09Z",
-      "Data Quality Tool": "2026-12-28T18:01:30Z",
-      "Completeness Analysis": "2026-12-28T18:01:33Z",
-      "Statistical Charts": "2026-12-28T18:01:51Z",
+      "Data Pre-Processing": "2026-12-29T15:54:37Z",
+      "Data Quality Tool": "2026-12-29T15:55:02Z",
+      "Completeness Analysis": "2026-12-29T15:55:05Z",
+      "Statistical Charts": "2026-12-29T15:55:16Z",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
-      "Pipeline Success": "2026-12-27T14:47:16Z",
+      "Pipeline Success": "2026-12-28T18:03:33Z",
       "Wiki check for keys": "2026-12-27T15:16:57Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-28T18:01:51+00:00",
+    "generated_at": "2026-12-29T15:55:16+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -121,7 +121,7 @@
       "byte_size": 19433,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e579f76ebc104c9efc4e6cbae229b5b36be43e7691db66f706d9c5ecb85393d2"
+        "value": "97f58d5a1ce3aeee11f7baa08e8cac0f1c627a010b1ead731f9016d17356192e"
       }
     },
     {
@@ -133,7 +133,7 @@
       "byte_size": 12774,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "462fe693d819e4e2449cb4929084d372ddfbc1621bb7de37e1d4f303106c4b23"
+        "value": "2e3db6113942e92eda6966d36aed95e666d372e3b0024e0ee6bf777395dcb929"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/sulbiate/metadata/processed/other_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 41979,
+      "byte_size": 41977,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "bab69c7c0ee4a59c1b0fc70b70a655990964e5a8cbf878d1ce077b4b6efeb2f7"
+        "value": "85258d1e8bb071c7ecd0d852fb625ae81a88ab4b85e04c6e1f857cd8a40c1e79"
       }
     },
     {
@@ -169,7 +169,7 @@
       "byte_size": 328,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "368aa77ae0b1d9aa1a56fcdc6aa6b1ec0b6fccd9bcb9a91580368b7b62bd8c4a"
+        "value": "a1412cf63671770c0e6566c8785c7f6e77ecccc837a4f931bc8d998cc31b6d1f"
       }
     },
     {
@@ -181,7 +181,7 @@
       "byte_size": 23003,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "fec122ad87da193994fe6920f38a150651a9ead4639f33f6de4cccd22268b9d9"
+        "value": "c2b94e4a463337c08363f441fe4b3723cb1ab05e82b616150c062581e630492f"
       }
     }
   ],
